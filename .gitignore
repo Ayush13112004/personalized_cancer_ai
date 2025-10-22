@@ -1,0 +1,18 @@
+# Data files
+data/raw/
+data/processed/
+
+# Trained models
+models/
+
+# Python virtual environment
+venv/
+*.env
+__pycache__/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints
+
+# OS-specific files
+.DS_Store
+Thumbs.db
